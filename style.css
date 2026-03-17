@@ -409,13 +409,25 @@ body.nav-open .menu-toggle span:nth-child(3) {
 }
 
 .text-intro {
-    max-width: 48rem;
+    max-width: 100%;
     display: flex;
     flex-direction: column;
-    gap: 1.5rem;
-    color: rgba(0, 0, 0, 0.6);
-    line-height: 1.8;
+    gap: 0.9rem;
+    color: rgba(0, 0, 0, 0.72);
+    line-height: 1.7;
     font-weight: 300;
+    margin-bottom: 2rem;
+    font-size: 1rem;
+}
+
+.text-intro .text-lead {
+    color: #3D5A47;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+}
+
+.text-intro + .image-full {
+    margin-top: 0;
 }
 
 /* Service Cards */
