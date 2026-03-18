@@ -63,8 +63,8 @@ unset($_SESSION['contact_values'], $_SESSION['contact_token']);
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../style.css">
-    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="../style.css?v=20260318">
+    <link rel="stylesheet" href="contact.css?v=20260318">
 </head>
 <body>
     <div class="page-shell">
