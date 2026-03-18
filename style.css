@@ -79,6 +79,30 @@ a {
     gap: 1.4rem;
 }
 
+.lang-switch {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.lang-link {
+    transition: color 0.3s ease, opacity 0.3s ease;
+}
+
+.lang-link.active {
+    color: #ffffff;
+    opacity: 1;
+}
+
+.lang-link:hover,
+.lang-link:focus-visible {
+    color: #ffffff;
+    opacity: 0.8;
+}
+
 .nav-link,
 .nav-cta {
     font-size: 0.72rem;
@@ -498,6 +522,64 @@ body.nav-open .menu-toggle span:nth-child(3) {
     gap: 2rem;
 }
 
+/* Contact Section */
+.contact-panel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2.5rem;
+    padding: 2.5rem 3rem;
+    border: 1px solid rgba(61, 90, 71, 0.15);
+    background: linear-gradient(135deg, rgba(61, 90, 71, 0.08), rgba(255, 255, 255, 0.9));
+}
+
+.contact-text {
+    max-width: 42rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    color: rgba(0, 0, 0, 0.65);
+    line-height: 1.7;
+}
+
+.contact-lead {
+    color: #3D5A47;
+    font-weight: 400;
+    letter-spacing: 0.03em;
+}
+
+.contact-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+}
+
+.contact-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 2.6rem;
+    border: 1px solid #3D5A47;
+    color: #3D5A47;
+    letter-spacing: 0.16em;
+    font-size: 0.8rem;
+    transition: all 0.3s ease;
+}
+
+.contact-button:hover,
+.contact-button:focus-visible {
+    background: #3D5A47;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.contact-email {
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    color: rgba(0, 0, 0, 0.55);
+}
+
 #company .section-header {
     margin-bottom: 2.25rem;
 }
@@ -801,6 +883,11 @@ body.nav-open .menu-toggle span:nth-child(3) {
         color: white;
     }
 
+    .lang-switch {
+        font-size: 0.9rem;
+        color: rgba(255, 255, 255, 0.9);
+    }
+
     .nav-cta {
         padding: 1rem 1.25rem;
         border-color: rgba(255, 255, 255, 0.28);
@@ -830,6 +917,20 @@ body.nav-open .menu-toggle span:nth-child(3) {
     .company-item {
         flex-direction: column;
         gap: 1rem;
+    }
+
+    .contact-panel {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 2rem;
+    }
+
+    .contact-actions {
+        width: 100%;
+    }
+
+    .contact-button {
+        width: 100%;
     }
 
     .site-footer {

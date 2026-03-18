@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form | SWEET BASIL SG HOLDINGS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="../contact.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="page-header">
+            <div class="container">
+                <a href="../../index-en.html" class="brand-mark">SWEET BASIL</a>
+                <div class="lang-switch" aria-label="Language switch">
+                    <a class="lang-link" href="../../contact/form.html">JP</a>
+                    <span>/</span>
+                    <a class="lang-link active" href="../../contact/en/form.html">EN</a>
+                </div>
+            </div>
+        </header>
+        <main class="container">
+            <div class="section-header">
+                <h1 class="page-title">CONTACT</h1>
+                <p class="page-subtitle">Get in Touch</p>
+                <p class="page-note">We typically respond within 2 business days.</p>
+            </div>
+            <div class="form-card">
+                <p class="form-lead">This is the HTML template. Use the PHP page for actual submission.</p>
+                <form action="input.php" method="get">
+                    <div class="form-grid">
+                        <div class="form-field">
+                            <label class="form-label" for="name">Name *</label>
+                            <input class="form-input" type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-field">
+                            <label class="form-label" for="company">Company</label>
+                            <input class="form-input" type="text" id="company" name="company">
+                        </div>
+                        <div class="form-field">
+                            <label class="form-label" for="email">Email *</label>
+                            <input class="form-input" type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-field">
+                            <label class="form-label" for="phone">Phone</label>
+                            <input class="form-input" type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-field full">
+                            <label class="form-label" for="subject">Subject</label>
+                            <input class="form-input" type="text" id="subject" name="subject">
+                        </div>
+                        <div class="form-field full">
+                            <label class="form-label" for="message">Message *</label>
+                            <textarea class="form-textarea" id="message" name="message" required></textarea>
+                        </div>
+                        <div class="form-field full consent">
+                            <label class="form-label">
+                                <input type="checkbox" name="agree" value="1" required>
+                                I agree to the handling of personal information.
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-actions">
+                        <a href="../../index-en.html" class="button-secondary">Back</a>
+                        <button class="button-primary" type="button">Review</button>
+                    </div>
+                </form>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
